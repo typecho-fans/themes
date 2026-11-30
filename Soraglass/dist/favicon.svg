@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 岁候轮盘 · 空璃（2026-11-25 第八十五轮）：玄墨方 + 纸白太极，只用主题核心二色。 -->
+  <rect width="64" height="64" rx="16" fill="#252229"/>
+  <circle cx="32" cy="32" r="23" fill="#f9f2e0"/>
+  <path d="M32 9 A23 23 0 0 1 32 55 A11.5 11.5 0 0 1 32 32 A11.5 11.5 0 0 0 32 9 Z" fill="#252229"/>
+  <circle cx="32" cy="20.5" r="4.5" fill="#252229"/>
+  <circle cx="32" cy="43.5" r="4.5" fill="#f9f2e0"/>
+</svg>

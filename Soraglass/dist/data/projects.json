@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Soraglass 主题",
+    "description": "本次实现的 Typecho 1.3 二次元毛玻璃主题",
+    "icon": "✦",
+    "cover": "dist/img/ph-1.svg",
+    "githubUrl": "",
+    "tags": ["Typecho", "Tailwind 4", "Vite"]
+  },
+  {
+    "name": "示例项目",
+    "description": "请在「设置外观 → 项目 JSON」中替换为自己的项目",
+    "icon": "🚀",
+    "cover": "dist/img/ph-2.svg",
+    "githubUrl": "",
+    "tags": ["Demo"]
+  }
+]

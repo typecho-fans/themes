@@ -28,7 +28,7 @@
 
  > `N/A`为不可用，`Special`为需要插件配合。
 
-### 作品索引 (12)
+### 作品索引 (13)
 
 ###### 注意排序与目录列表相同，自增上方插件数，简介不要过长，多人作者用,空格分隔。
 
@@ -38,6 +38,7 @@
 [GreenGrapes](GreenGrapes) | 响应式绿色科技感双栏主题 | 1.0.2 | [hongweipeng](https://github.com/hongweipeng) | [Download]()
 [Nova](Nova) | 仿Farbox响应式极简单栏主题 | 1.0.1 | [jiya](https://github.com/shuxiao9058) | [Special]()
 [Slanted](Slanted) | (WordPress移植)响应式多配色个性主题 | 1.1.0 | [DT27](https://github.com/DT27) | [Special]()
+[Soraglass](Soraglass) | 东方纸墨风昼夜双景主题，含画廊/岁候/时光机等独立页 | 1.4.2 | [oyj135](https://github.com/oyj135) | [Download](https://github.com/oyj135/soraglass/releases/download/v1.4.2/soraglass.zip)
 [Tiphia](https://github.com/cairbin/tiphia-for-typecho) | (TiphiaPress移植)一款简洁清爽的响应式单栏主题 | 1.1.0 | [CairBin](https://github.com/cairbin) | [Download]()
 [Yakumo](Yakumo) | (Ghost移植)响应式大Banner单栏主题 | 1.0.0 | [八云酱](https://github.com/bayunjiang) | [Special]()
 [JieXiang](jiexiang) | “结香”多配色简洁双栏主题 | 1.0.1 | [ShingChi](https://github.com/shingchi) | [Download]()
