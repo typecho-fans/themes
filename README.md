@@ -11,7 +11,7 @@
 
 ### 使用帮助
 
-点击右上角绿色按钮处克隆git地址或打包下载所有主题，推荐安装:card_file_box:[**TeStore**](https://github.com/typecho-fans/plugins/releases/download/plugins-S_to_Z/TeStore.zip)应用市场，已支持解析本目录作品索引表格，在线搜索并一键安装、更新主题。
+点击右上角绿色按钮处克隆git地址或打包下载所有主题，推荐安装 🗃️ [**TeStore**](https://github.com/typecho-fans/plugins/releases/download/plugins-S_to_Z/TeStore.zip)应用市场，已支持解析本目录作品索引表格，在线搜索并一键安装、更新主题。
 
 ### 作者须知
 
