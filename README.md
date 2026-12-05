@@ -3,6 +3,7 @@
 ## Typecho爱好者主题集群（社区维护版目录）
 
 [![compatible](https://img.shields.io/badge/Typecho-%3E%3D1.0-red.svg?style=for-the-badge)](https://github.com/typecho/typecho)
+[![download TeStore](https://img.shields.io/badge/TeStore-Download-green.svg?style=for-the-badge)](https://github.com/typecho-fans/plugins/releases/download/plugins-S_to_Z/TeStore.zip)
 [![contributors](https://img.shields.io/github/contributors/typecho-fans/themes.svg?style=for-the-badge)](https://github.com/typecho-fans/plugins/graphs/contributors)
 
  > 本项目中主题由社区成员共同维护，原则上均支持1.0+版本。用户可提交问题或建议至[issues](https://github.com/typecho-fans/plugins/issues)，作者加入请阅读下方须知。:penguin:交流群号：[**40412938**](http://shang.qq.com/wpa/qunwpa?idkey=a5a8afedf099e18ddf9b530db9217251e39001d52aace42888bf470d9b6cb86a)
@@ -10,7 +11,7 @@
 
 ### 使用帮助
 
-点击右上角绿色按钮处克隆git地址或打包下载所有主题。
+点击右上角绿色按钮处克隆git地址或打包下载所有主题，推荐安装:card_file_box:[**TeStore**](https://github.com/typecho-fans/plugins/releases/download/plugins-S_to_Z/TeStore.zip)应用市场，已支持解析本目录作品索引表格，在线搜索并一键安装、更新主题。
 
 ### 作者须知
 
